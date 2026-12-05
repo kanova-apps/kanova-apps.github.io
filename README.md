@@ -1,4 +1,4 @@
-# Kanova website
-Upload the contents of this folder to the main branch root of kanova-apps.github.io. Keep the assets and crosspath directories intact. GitHub Pages is already configured.
+# CrossPath website replacement draft
+Copy index.html, assets and page directories into the existing GitHub Pages publishing root. Preserve unrelated repository files and existing assets. No build step required.
 
-Before public app release: confirm privacy disclosures against the final app, including retention, backups, identifiers, analytics, email processing, age eligibility and operator details; finalize terms and effective dates; test reporting and response procedures, links and actual Release build on physical devices. Replace pre-release wording only after review. The SVG is a website illustration, not the official app icon. No analytics scripts or external assets are included.
+Before publishing: confirm operator legal name, minimum age, effective date, actual data categories and recipients, hosting regions, retention periods, deletion workflows (including anonymous safety accounts), moderation procedures and privacy rights. Review applicable laws with counsel. Synchronize in-app legal text and policy versions. Remove POLICY DRAFT labels only after approval. Verify all feature claims on Release and all URLs on GitHub Pages. No App Store link is included because availability is unverified. This is a replacement draft, not a merge against the existing repository.
